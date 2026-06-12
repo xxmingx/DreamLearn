@@ -1,0 +1,6 @@
+{
+  "name": "梦学",
+  "description": "梦学 - 专注成长的刷题与错题本智能学习中心",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
